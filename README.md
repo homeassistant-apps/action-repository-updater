@@ -352,7 +352,7 @@ SOFTWARE.
 [frenck]: https://github.com/frenck
 [issue]: https://github.com/homeassistant-apps/action-repository-updater/issues
 [license-shield]: https://img.shields.io/github/license/homeassistant-apps/action-repository-updater.svg
-[maintenance-shield]: https://img.shields.io/maintenance/yes/2026.svg
+[maintenance-shield]: https://img.shields.io/maintenance/yes/2027.svg
 [project-stage-shield]: https://img.shields.io/badge/project%20stage-production%20ready-brightgreen.svg
 [pypi-shield]: https://img.shields.io/pypi/v/homeassistant-apps-repository-updater.svg
 [pypi]: https://pypi.org/project/homeassistant-apps-repository-updater
